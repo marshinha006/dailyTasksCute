@@ -1,0 +1,9 @@
+config.json
+bot_offset.json
+widget_position.json
+tasks.json
+android_app/config.json
+android_app/.buildozer/
+android_app/bin/
+android_app/__pycache__/
+*.pyc
